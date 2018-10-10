@@ -5,7 +5,7 @@
   For one, this means file recovery is very simple. If you forget your password, then you can do some finagling in the command prompt and get them open. BUT, if someone really wanted to break in, and they knew how to do it, it would be easy to access your sensitive files.
 
 # Why would anybody use this anyway?
-  To put it quite simply, convenience. This application is download-and-go type of deal, and it works flawlessly without installing anything. Also, this script is meant to stop the AVERAGE USER. A average user will(probably) not be able to break this scrip. The government will. Cyber-security experts will. Heck, anybody who knows how to use the "dir" command will have a pretty good shoot at breaking into your files. This is just to stop normal users. With that out of the way, let's go over some ways to secure File Guardian.
+  To put it quite simply, convenience. This application is the download-and-go type of deal, and it works flawlessly without installing anything. Also, this script is meant to stop the AVERAGE USER. A average user will(probably) not be able to break this scrip. The government will. Cyber-security experts will. Heck, anybody who knows how to use the "dir" command will have a pretty good shoot at breaking into your files. This is just to stop normal users. With that out of the way, let's go over some ways to secure File Guardian.
 
 # Best Security Practices
 
