@@ -51,8 +51,10 @@ This means that an error has occurred upon attempting to unlock/lock flash drive
 ## Password
   The password will be kept in the "var" variable. The password is defined in ":onepass" and ":open" and ":closed"(Great if you want different blocks to be executed depending on directory status). You can also have the password be defined in a text document. If so, you must comment-out 
 > "set var=(PASSWORD_HERE)"
+
 (This can be done by putting "::" in front of the line), and un-comment 
 > "set /p var=<(PATH_TO_FILE_NAME)" 
+
 The file containing the password MUST be a text document, and it MUST contain ONLY the password.
 
 # Conclusion
