@@ -26,7 +26,7 @@ NOTE: IF YOU MAKE FILE GUARDIAN A SELF_EXTRACTING EXECUTABLE, then you will need
 1. Turn on "oneblock" feature
 2. Go to ":open", and go through the procedures to have the script check a text document for the password(How to do this is mentioned earlier in this article).
 3. Type in the path of text document, using the "unlocked" variable.
-> C:\Users\Desktop\%unlocked%\password.txt
+> C:\Users\Desktop\\%unlocked%\password.txt
  
 4. Repeat steps 2-3, except under the ":closed" block, and replace "%unocked% with "%locked%".
 
