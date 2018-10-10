@@ -1,5 +1,5 @@
 # Let's be honest...
-  Look, let's be honest. File Guardian is NOT a foolproof way of securing your files. It uses no encryption, or proprietary means of hiding files. It uses SYSTEM COMMANDS to add the attributes "hidden" and "system" to directories. These attributes can be removed with one command:
+  Look, lets be honest. File Guardian is NOT a foolproof way of securing your files. It uses no encryption, or proprietary means of hiding files. It uses SYSTEM COMMANDS to add the attributes "hidden" and "system" to directories. These attributes can be removed with one command:
 > attrib -h -s  (FILE_NAME)
 
   In one hand, this means file recovery is very simple. If you forget your password, then you can do some finagling in the command prompt and get them open. If someone really wanted to break in, and they knew how to do it, it would be child's play to access your sensitive files.
