@@ -15,7 +15,9 @@
 > 
 > +=======================================================+
 
-This means that an error has occurred upon attempting to unlock/lock flash drive. See !here! for more info.
+This means that an error has occurred upon attempting to unlock/lock flash drive. I would recommend doing some research on your own(Google is your best friend here!). Remember, the command being used to "lock" the files is the "attrib" command, and we are adding the attributes "hidden", and "system" to the directory. Command:
+> attrib -h -s (FILE_NAME)
+Just look up some examples, and you should be able to figure it out. Remember, if you have any questions, feel free to open an issue!
 
 ## [B]: Lock Directory
   This option is for locking your directory. Again, very self-explanatory. See above for error details.
